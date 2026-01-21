@@ -1,0 +1,17 @@
+# Core Data Processing
+pandas
+numpy
+scipy
+
+# Visualization
+matplotlib
+
+# Financial Data & Trading
+yfinance
+
+# AI & Sentiment Analysis
+google-generativeai
+python-dotenv
+
+# Interactive Environment (if using local VS Code/Scripts)
+ipykernel
